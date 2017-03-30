@@ -14,17 +14,17 @@ The goals / steps of this project are the following:
 
 [//]: # (Image References)
 
-[randomTrainingDataSet]: writeup/randomTrainingDataSet.png "Random Training Input Images"
-[originalSpreadOfInput]: writeup/originalSpreadOfInput.png "Input data bar chart"
-[shiftedImage]: writeup/shiftedImage.png "After image shift"
-[rotatedImage]: writeup/rotatedImage.jpg "After image rotation"
-[histogramEqualization]: writeup/histogramEqualization.png "After histogram Equalization"
-[externalOutput]: writeup/externalOutput.png "Output for external images"
-[image1]: own-images/1.png "Web Image 1"
-[image2]: own-images/2.png "Web Image 2"
-[image3]: own-images/3.png "Web Image 3"
-[image4]: own-images/4.png "Web Image 4"
-[image5]: own-images/5.png "Web Image 5"
+[randomTrainingDataSet]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/randomTrainingDataSet.png "Random Training Input Images"
+[originalSpreadOfInput]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/originalSpreadOfInput.png "Input data bar chart"
+[shiftedImage]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/shiftedImage.png "After image shift"
+[rotatedImage]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/rotatedImage.jpg "After image rotation"
+[histogramEqualization]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/histogramEqualization.png "After histogram Equalization"
+[externalOutput]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/writeup/externalOutput.png "Output for external images"
+[image1]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/own-images/1.png "Web Image 1"
+[image2]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/own-images/2.png "Web Image 2"
+[image3]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/own-images/3.png "Web Image 3"
+[image4]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/own-images/4.png "Web Image 4"
+[image5]: https://github.com/anvaysrivastava/CarND-Traffic-Sign-Classifier-Project/blob/master/own-images/5.png "Web Image 5"
 
 ## Rubric Points
 Here I will consider the [rubric points](https://review.udacity.com/#!/rubrics/481/view) individually and describe how I addressed each point in my implementation.  
