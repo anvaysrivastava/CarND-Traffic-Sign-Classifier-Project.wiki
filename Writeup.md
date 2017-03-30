@@ -122,7 +122,7 @@ My final model results were:
 * test set accuracy of 0.901
 
 
-### Test a Model on New Images
+### [Test a Model on New Images](http://anvay.xyz/CarND-Traffic-Sign-Classifier-Project/Traffic_Sign_Classifier.html#Step-3:-Test-a-Model-on-New-Images)
 
 #### Acquiring New Images
 
